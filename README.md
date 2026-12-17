@@ -7,6 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkateswararao-ganguru-727536327/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venkateswararaoganguru-hue)
+[![Portfolio Website](https://img.shields.io/badge/Portfolio_Website-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venkateswararaoganguru-hue.github.io/)
 ![Location](https://img.shields.io/badge/Frisco%2C_TX-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Open to work](https://img.shields.io/badge/Open_to-Senior_AI%2FML_%26_GenAI_Roles-2EA44F?style=for-the-badge)
 
