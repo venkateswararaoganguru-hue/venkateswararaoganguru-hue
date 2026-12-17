@@ -132,7 +132,7 @@ quickstart, and reproducible evaluation commands.
 ### 1️⃣ [Enterprise AI RAG Assistant](https://github.com/venkateswararaoganguru-hue/enterprise-ai-rag-assistant)
 Document ingestion → chunking → MiniLM embeddings → Pinecone retrieval →
 cited LLM answers, with FastAPI + Streamlit front ends and retrieval
-evaluation (recall@k). **4 tests passing.**
+evaluation (recall@k). **6 tests passing.**
 
 **Tech Stack:** Python, LangChain, Pinecone, Sentence Transformers, FastAPI, Streamlit, Docker
 
@@ -141,7 +141,7 @@ Multi-step planner, typed tool registry (cited BM25 knowledge search, safe
 calculator, ticket tools, summarizer), executor with retries,
 human-approval gate for sensitive actions, RBAC, PII redaction,
 prompt-injection blocking, and a full audit log. Provider-agnostic LLM
-planner adapter for LangChain / Azure OpenAI / Bedrock. **18 tests passing.**
+planner adapter for LangChain / Azure OpenAI / Bedrock. **21 tests passing.**
 
 **Tech Stack:** Python, FastAPI, Pydantic, BM25, Docker
 
@@ -149,7 +149,7 @@ planner adapter for LangChain / Azure OpenAI / Bedrock. **18 tests passing.**
 Golden-dataset RAG evaluation — Recall@k / Precision@k / MRR, grounding and
 citation-validity checks, unsupported-claim flags, tool-call accuracy — plus
 PII redaction, prompt-injection detection, RBAC document filtering, and a
-regression gate that fails when quality drops. **25 tests passing.**
+regression gate that fails when quality drops. **28 tests passing.**
 
 **Tech Stack:** Python, FastAPI, Pydantic, Docker
 
@@ -157,14 +157,14 @@ regression gate that fails when quality drops. **25 tests passing.**
 Imbalanced classification (~1% fraud) with gradient boosting + Isolation
 Forest anomaly detection, threshold tuning, explainable risk scores, and a
 FastAPI scoring API. Synthetic benchmark (seed 42): **PR-AUC 0.57** vs 0.014
-trivial baseline, precision 0.72 / recall 0.55. **13 tests passing.**
+trivial baseline, precision 0.72 / recall 0.55. **15 tests passing.**
 
 **Tech Stack:** Python, Scikit-learn, Pandas, NumPy, FastAPI, Docker
 
 ### 5️⃣ [E-Commerce Search & Recommendations](https://github.com/venkateswararaoganguru-hue/ecommerce-search-recommendations)
 Item-item collaborative filtering with cold-start fallback, BM25 search plus
 a learning-to-rank model, NDCG@10 / MRR / Recall@10 offline evaluation, and
-A/B test analysis for CTR experiments. **17 tests passing.**
+A/B test analysis for CTR experiments. **19 tests passing.**
 
 **Tech Stack:** Python, Scikit-learn, BM25, FastAPI, Docker
 
@@ -172,7 +172,7 @@ A/B test analysis for CTR experiments. **17 tests passing.**
 Data validation, training with experiment tracking, versioned model registry
 with promote-to-production, PSI + KS drift detection with retraining
 triggers, and FastAPI serving with Prometheus-style metrics.
-**19 tests passing.**
+**21 tests passing.**
 
 **Tech Stack:** Python, Scikit-learn, FastAPI, Prometheus-style metrics, Docker
 
